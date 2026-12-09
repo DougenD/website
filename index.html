@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>DougenD 豆羹 · 桌面机器人</title>
+<meta name="description" content="DougenD（豆羹）— 桌面级机器人，小体积、真交互、长期陪伴。" />
+<style>
+  :root{--bg:#0b0d10;--fg:#e9edf2;--muted:#9aa4b2;--accent:#ff6b3d;}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.7 -apple-system,"PingFang SC","Microsoft YaHei",sans-serif}
+  a{color:var(--accent);text-decoration:none}
+  .wrap{max-width:920px;margin:0 auto;padding:0 24px}
+  header{padding:28px 0;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #1b2027}
+  .logo{font-weight:700;letter-spacing:.5px;font-size:19px}
+  .logo span{color:var(--accent)}
+  nav a{color:var(--muted);margin-left:20px;font-size:14px}
+  .hero{padding:110px 0 80px}
+  .kicker{color:var(--accent);font-size:14px;letter-spacing:2px;text-transform:uppercase}
+  h1{font-size:52px;line-height:1.15;margin:18px 0 20px;font-weight:800}
+  h1 em{font-style:normal;color:var(--accent)}
+  .lead{color:var(--muted);font-size:19px;max-width:640px}
+  .cta{margin-top:38px;display:flex;gap:14px;flex-wrap:wrap}
+  .btn{display:inline-block;padding:14px 26px;border-radius:10px;font-weight:600;font-size:15px}
+  .btn.primary{background:var(--accent);color:#111}
+  .btn.ghost{border:1px solid #2a313a;color:var(--fg)}
+  section{padding:64px 0;border-top:1px solid #1b2027}
+  h2{font-size:26px;margin:0 0 28px;font-weight:700}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+  .card{background:#11151a;border:1px solid #1e242c;border-radius:14px;padding:22px}
+  .card h3{margin:0 0 8px;font-size:17px}
+  .card p{margin:0;color:var(--muted);font-size:14.5px}
+  footer{padding:44px 0;color:var(--muted);font-size:13px;border-top:1px solid #1b2027}
+  @media(max-width:640px){h1{font-size:36px}.hero{padding:70px 0 50px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="logo">DougenD<span>.</span></div>
+    <nav>
+      <a href="#product">产品</a>
+      <a href="#tech">技术</a>
+      <a href="#contact">联系</a>
+    </nav>
+  </header>
+
+  <div class="hero">
+    <div class="kicker">Desktop Robotics</div>
+    <h1>桌面上的<em>另一个生命</em></h1>
+    <p class="lead">DougenD（豆羹）做桌面级机器人：小体积、真交互、长期陪伴。语音完全在端侧处理，对话不上云。</p>
+    <div class="cta">
+      <a class="btn primary" href="mailto:dengzhongquan@huazhijia.cn?subject=%E7%94%B3%E8%AF%B7%E4%BD%93%E9%AA%8C">申请体验</a>
+      <a class="btn ghost" href="https://github.com/DougenD">开发者入口</a>
+    </div>
+  </div>
+
+  <section id="product">
+    <h2>产品方向</h2>
+    <div class="grid">
+      <div class="card"><h3>桌面机器人</h3><p>陪伴型桌面本体，能动、能听、能看见你。</p></div>
+      <div class="card"><h3>端侧语音</h3><p>离线 ASR / TTS / 声纹，隐私数据不出设备。</p></div>
+      <div class="card"><h3>开放生态</h3><p>技能、插件与自动化，让机器人长出自己的性格。</p></div>
+    </div>
+  </section>
+
+  <section id="tech">
+    <h2>技术取向</h2>
+    <div class="grid">
+      <div class="card"><h3>本地优先</h3><p>核心推理与语音链路在本地完成，断网仍可用。</p></div>
+      <div class="card"><h3>可维护</h3><p>模块化硬件与固件，可升级、可维修、可回收。</p></div>
+      <div class="card"><h3>可编程</h3><p>开放接口，开发者可以定义它的行为与人格。</p></div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>联系</h2>
+    <p class="lead">合作、试用、投资：<a href="mailto:dengzhongquan@huazhijia.cn">dengzhongquan@huazhijia.cn</a></p>
+  </section>
+
+  <footer>
+    © 2026 华智家（成都）科技有限公司 · DougenD 豆羹
+  </footer>
+</div>
+</body>
+</html>
